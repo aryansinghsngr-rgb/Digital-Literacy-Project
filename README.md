@@ -1,110 +1,85 @@
+# VityarthiProject-CSE0001
+# CSE0001 – Digital Literacy Project
+### VIT Bhopal University | VITyarthi E-Learning Platform
 
-\\\# Digital Literacy Portfolio — CSE0001
+---
 
-\\\*\\\*VIT Bhopal University | VITyarthi E-Learning Platform\\\*\\\*
+| Field | Details |
+|-------|---------|
+| **Name** | Aryan Singh Sengar |
+| **Registration No.** | 25BAI11287 |
+| **Branch** | B.Tech – Computer Science & Engineering |
+| **Year** | First Year (2025–26) |
+| **Course Code** | CSE0001 – Digital Literacy |
+| **Submission Date** | March 2026 |
 
-\\-\--
+---
 
-\\\#\\\#  Student Details
+## Project Overview
 
-| Field | Details    
-| \\\*\\\*Name\\\*\\\* | \\\*(Aryan Singh Sengar)\\\* |    
-| \\\*\\\*Registration No.\\\*\\\* | \\\*(25BAI11287)\\\* |    
-| \\\*\\\*Branch\\\*\\\* | \\\*(CSE(AIML)\\\* |    
-| \\\*\\\*Year\\\*\\\* | First Year B.Tech |    
-| \\\*\\\*Course Code\\\*\\\* | CSE0001 – Digital Literacy |
+This repository is my **Digital Literacy Portfolio**, submitted as the course project for CSE0001. As part of the Student Digital Ambassador scenario, I have completed five tasks spanning digital literacy awareness, professional online presence, coding platforms, email etiquette, and cybercrime awareness.
 
-\\\#\\\# About This Project
+---
 
-This repository is my Digital Literacy Portfolio, submitted as part of the \\\*\\\*CSE0001 – Digital Literacy\\\*\\\* course at VIT Bhopal University. The assignment scenario places me in the role of a \\\*\\\*Student Digital Ambassador\\\*\\\*, responsible for helping peers navigate the digital world safely and professionally.
+## Repository Structure
 
-The portfolio is organized across \\\*\\\*five tasks\\\*\\\*, each corresponding to one course module — covering infographic design, professional online profiles, coding platforms, email communication, and cybercrime awareness.
+```
+digital-literacy-project/
+├── README.md
+├── report/
+│   └── Project_Report.docx
+├── task-1-presentation/
+│   ├── infographic-description.md
+│   └── [infographic image exported from Canva]
+├── task-2-portfolio/
+│   ├── portfolio-reflection.md
+│   └── [profile screenshots]
+├── task-3-platforms/
+│   ├── platforms-reflection.md
+│   ├── [HackerRank challenge screenshot]
+│   └── [Google Form screenshot]
+├── task-4-email-etiquette/
+│   ├── email-drafts.md
+│   └── social-media-checklist.md
+└── task-5-cybercrime/
+    ├── casestudy.md
+    └── prevention-checklist.md
+```
 
-\\-\--
+---
 
-\\\#\\\#  Repository Structure    
-\\\`\\\`\\\`    
-digital-literacy-project/    
-│    
-├── README.md                              
-│    
-├── report/    
-│   └── Project\\\_Report.pdf                
-│    
-├── task-1-presentation/    
-│   └── infographic.png / canva-link.txt    
-│    
-├── task-2-portfolio/    
-│   └── github-profile.png    
-│   └── linkedin-profile.png    
-│   └── \\\[other platform screenshots\\\]    
-│    
-├── task-3-platforms/    
-│   └── coding-challenge.png    
-│   └── google-form.png    
-│   └── google-sheet-responses.png    
-│    
-├── task-4-email-etiquette/    
-│   └── email-drafts.pdf / .txt    
-│   └── social-media-checklist.md    
-│    
-└── task-5-cybercrime/    
-    └── casestudy.md    
-    └── prevention-checklist.md    
-\\\`\\\`\\\`
+## Module Summaries
 
-\\-\--
+### Task 1 – Digital Literacy Infographic
+Created a one-page infographic using **Canva** covering: what digital literacy is, safe internet practices, and professional online presence. The design uses simple icons, a clean layout, and student-friendly language.
 
-\\\#\\\#  Task Summaries
+### Task 2 – Student Digital Portfolio
+Set up professional profiles on **GitHub**, **LinkedIn**, and **Kaggle**. Each platform serves a distinct purpose — GitHub for code, LinkedIn for career networking, and Kaggle for data science learning.
 
-\\\#\\\#\\\# Task 1 — Digital Literacy Awareness Infographic (Module 1\\)    
-Created a one-page infographic using \\\*\\\*\\\[ Canva\\\]\\\*\\\* covering the topics of digital literacy, safe internet practices, and professional online presence.
+### Task 3 – Coding & Collaboration Platforms
+Completed the **"Solve Me First"** challenge on HackerRank. Built a 5-question **Digital Literacy Awareness Quiz** on Google Forms, linked to a Google Sheet for response tracking.
 
-\\\#\\\#\\\# Task 2 — Student Digital Portfolio (Module 2\\)    
-Set up professional profiles on the following platforms:
+🔗 **Google Form Quiz Link:** [Digital Literacy Awareness Quiz](https://forms.google.com) *(replace with your actual form link)*
 
-| Platform | Profile Link |    
-| GitHub | \\\[github.com |    
-\[aryansinghsngr-rgb\](https://github.com/aryansinghsngr-rgb/Digital-Literacy-Project/upload/main) )    
-| LinkedIn | https://www.linkedin.com/in/aryan-singh-sengar-95340a382/   
-| KAGGLE    
-\[aryansinghsengar | Kaggle\](https://www.kaggle.com/aryansinghsengar)
+### Task 4 – Professional Email & Etiquette
+Drafted two professional emails: one requesting a deadline extension and one expressing internship interest. Created a Social Media Do's and Don'ts checklist for college students.
 
-\\-\--
+### Task 5 – Cybercrime Awareness
+Researched **Phishing** as a cybercrime type. Wrote a detailed case study and produced a 10-point "Stay Safe Online" checklist tailored for Indian college students, including UPI safety tips.
 
-\\\#\\\#\\\# Task 3 — Coding & Collaboration Platforms (Module 3\\)    
-\\- Completed a beginner coding challenge on \\\*\\\*\\\[HackerRank \\\]\\\*\\\*    
-\\-  \\\*\\\*Digital Literacy Awareness Quiz\\\*\\\*
+---
 
-\\\#\\\#\\\# Task 4 — Professional Email & Etiquette Guide (Module 4\\)    
-\\- Drafted two professional emails (professor extension request \\+ internship inquiry)    
-\\- Created a Social Media Do's and Don'ts checklist for college students
+## Tools & Platforms Used
 
-\\\#\\\#\\\# Task 5 — Cybercrime Awareness Case Study (Module 5\\)    
-\\- Wrote a case study on \\\*\\\*\\\[Phishing / UPI Fraud / Identity Theft / Cyberbullying / Ransomware\\\]\\\*\\\*    
-\\- Created a 'Stay Safe Online' prevention checklist tailored for Indian college students    
-\\- Reporting resource: \\\[cybercrime.gov.in\\\](https://cybercrime.gov.in) | Helpline: \\\*\\\*1930\\\*\\\*
+| Task | Tools Used |
+|------|-----------|
+| Task 1 | Canva |
+| Task 2 | GitHub, LinkedIn, Kaggle |
+| Task 3 | HackerRank, Google Forms, Google Sheets |
+| Task 4 | Google Docs (drafting) |
+| Task 5 | cybercrime.gov.in, news research |
 
-\\-\--
+---
 
-\\\#\\\# 🔗 Useful Links    
-| Canva | \\\[canva.com\\\](https://canva.com) |    
-| GitHub | \\\[github.com\\\](https://github.com) |    
-| LinkedIn | \\\[linkedin.com\\\](https://linkedin.com) |    
-| HackerRank | \\\[hackerrank.com\\\](https://hackerrank.com) |    
-| Google Forms | \\\[forms.google.com\\\](https://forms.google.com) |    
-| Cyber Crime Portal | \\\[cybercrime.gov.in\\\](https://cybercrime.gov.in) |    
-| Cyber Crime Helpline | 1930 (24×7) |
-
-\\-\--
-
-\\\#\\\#  Project Report
-
-The full written report is available in the \\\`report/\\\` folder:    
- \\\[\\\`report/Project\\\_Report.pdf\\\`\\\](./report/Project\\\_Report.pdf)
-
-\\-\--
-
-\\\*Submitted for CSE0001 – Digital Literacy | VIT Bhopal University\\\*  
-
-
+## Academic Integrity Statement
+All written content in this repository is my own original work. AI tools were used only to understand concepts; all reflections and write-ups reflect my own understanding and experience.
